@@ -64,3 +64,11 @@ python -m http.server 8000 -d dist
 ## Публикация
 
 Workflow `.github/workflows/deploy.yml` запускается при пуше в `main`, выполняет `python build.py` и публикует `dist/` через официальные GitHub Actions.
+
+### Первая настройка GitHub Pages
+
+1. Откройте **Settings → Pages**.
+2. В разделе **Build and deployment** выберите **Source → GitHub Actions**.
+3. Перейдите в **Actions → Deploy site to GitHub Pages** и нажмите **Re-run all jobs** (или сделайте новый push в `main`).
+
+После этого сайт будет доступен по адресу **https://n1zyx3.github.io/EGE-codes/** и будет обновляться при каждом пуше.
