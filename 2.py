@@ -1,3 +1,7 @@
+# @title Таблицы истинности логических выражений
+# @tag таблица_истинности, логическое_выражение
+
+# @section Шаблон
 print('x y z w')
 from itertools import *
 for x, y, z, w in product([0, 1], repeat = 4):
@@ -7,3 +11,4 @@ for x, y, z, w in product([0, 1], repeat = 4):
         print(x, y, z, w, 0)
 
 # Продвинутый вариант
+print("soon / скоро")

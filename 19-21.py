@@ -1,4 +1,7 @@
-# Одна куча
+# @title Теория игр
+# @tag камни, стратегия
+
+# @section Одна куча
 def g(s, p):
     # Указываем условие победы (например, куча >= 88)
     if s >= 88:
@@ -22,7 +25,7 @@ print('19:', [s for s in range(1, 88) if g(s, 1)])
 print('20:', [s for s in range(1, 88) if not g(s, 1) and g(s, 3)])
 print('21:', [s for s in range(1, 88) if not g(s, 1) and g(s, 4)])
 
-# Две кучи
+# @section Две кучи
 def g(s1, s2, p):
     # Условие победы (например, сумма камней >= 87)
     if s1 + s2 >= 87:
