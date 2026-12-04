@@ -744,7 +744,7 @@ def render_index(tasks: list[Task], repo_url: str | None) -> str:
           <h1>ЕГЭ по информатике</h1>
           <p class="lead">Готовые Python-шаблоны: выберите номер задания, скопируйте код и адаптируйте его под условие задачи.</p>
           <div class="hero-stats">{''.join(stats)}</div>
-          <p class="hero-hint">Быстрый поиск по номеру — клавиша <kbd>/</kbd></p>
+          <p class="hero-hint">Быстрый поиск по номеру — клавиша <kbd>/</kbd> или <kbd>.</kbd></p>
         </section>
         <p class="list-title">Все задания</p>
         {grid}

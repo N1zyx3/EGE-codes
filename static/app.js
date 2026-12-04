@@ -176,7 +176,10 @@
         target.tagName === "TEXTAREA" ||
         target.isContentEditable);
 
-    if (event.key === "/" && !typing) {
+    var searchShortcut =
+      event.code === "Slash" || event.key === "/" || event.key === ".";
+
+    if (searchShortcut && !typing) {
       event.preventDefault();
       if (isMobile() && sidebar && !sidebar.classList.contains("is-open")) {
         openSidebar();
