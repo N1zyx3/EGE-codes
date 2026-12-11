@@ -2,10 +2,11 @@
 # @summary Шаблон для задания 27 с поиском центроидов кластеров.
 # @tag кластеры, координаты, центроид
 
+# @note ! Шаблон не проверялся на практике
+
 # @section Шаблон
 from statistics import mean
 from math import dist
-
 
 def get(cluster):
     m = []

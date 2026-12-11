@@ -20,11 +20,11 @@ def f(x, a):
 d=[a for a in range(200) if all(f(x, a)==1 for x in range(1000))] # См. примечание
 print(min(d)) # См. какое число нужно в ответе
 
-# @section Выражение с параметром a
-# @warning Перебор x и y до 1000 для каждого a считается долго.
-def f(x, y, a):
-    return (x - 3*y < a) or (y > 400) or (x > 56)
-
-for a in range(1, 1000):
-    if all(f(x, y, a) == 1 for x in range(1, 1000) for y in range(1, 1000)):
-        print(a)
+# @section Отрезки
+p=[i for i in range(25, 65)]
+q=[i for i in range(40, 116)]
+a=[]
+for x in range(150):
+    if (x not in p) or (x not in q) or (x in a)==0:
+        a.append(x)
+print(a)

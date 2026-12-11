@@ -2,26 +2,24 @@
 # @summary Шаблоны для рекурсивных функций и пересчёта по массивам.
 # @tag рекурсия, функции, массивы
 
+# @note ! Шаблон не проверялся на практике
+# @note
+# Если возникает ошибка `RecursionError`, считайте вручную.
+# Если считает долго, добавьте `from functools import lru_cache` и напишите
+# `@lru_cache(None)` перед каждым `def`.
+# @end
+
 # @section Одна функция
 import sys
 
 sys.setrecursionlimit(10**6)
-
-
 def f(n):
     if n == 1:
         return 1
     if n > 1:
         return f(n - 1) + n
 
-
 print(f(20))
-
-# @note
-# Если возникает ошибка `RecursionError`, считайте вручную.
-# Если считает долго, добавьте `from functools import lru_cache` и напишите
-# `@lru_cache(None)` перед каждым `def`.
-# @end
 
 # @section Две функции
 g = [0] * 1000000
