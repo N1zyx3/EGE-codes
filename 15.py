@@ -19,3 +19,12 @@ def f(x, a):
     return ((x & 51) == 0) or (((x & 42) == 0) <= ((x & a) != 0))
 d=[a for a in range(200) if all(f(x, a)==1 for x in range(1000))] # См. примечание
 print(min(d)) # См. какое число нужно в ответе
+
+# @section Выражение с параметром a
+# @warning Перебор x и y до 1000 для каждого a считается долго.
+def f(x, y, a):
+    return (x - 3*y < a) or (y > 400) or (x > 56)
+
+for a in range(1, 1000):
+    if all(f(x, y, a) == 1 for x in range(1, 1000) for y in range(1, 1000)):
+        print(a)

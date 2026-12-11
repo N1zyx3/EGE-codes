@@ -52,3 +52,30 @@ S1 = 7
 print('19:', [s2 for s2 in range(1, 80) if g(S1, s2, 1)])
 print('20:', [s2 for s2 in range(1, 80) if not g(S1, s2, 1) and g(S1, s2, 3)])
 print('21:', [s2 for s2 in range(1, 80) if not g(S1, s2, 1) and g(S1, s2, 4)])
+
+# @section Компактный шаблон: одна куча
+# @note В 19 задании везде `or`. Для 20/21 меняйте условие победы и глубину.
+def f(s, k):
+    if s >= 342 or k > 2:
+        return k == 2  # для 21 задания: k == 4
+    if k % 2:
+        return f(s + 7, k + 1) or f(s * 3, k + 1)
+    else:
+        return f(s + 7, k + 1) and f(s * 3, k + 1)
+
+for s in range(1, 300):
+    if f(s, 0):
+        print(s)
+
+# @section Компактный шаблон: две кучи
+def f(s, y, k):
+    if s + y >= 223 or k > 2:
+        return k == 2  # для 21 задания: k == 4
+    if k % 2:
+        return f(s + 1, y, k + 1) or f(s * 2, y, k + 1) or f(s, y + 1, k + 1) or f(s, y * 2, k + 1)
+    else:
+        return f(s + 1, y, k + 1) and f(s * 2, y, k + 1) and f(s, y + 1, k + 1) and f(s, y * 2, k + 1)
+
+for s in range(1, 206):
+    if f(17, s, 0):
+        print(s)

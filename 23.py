@@ -16,3 +16,14 @@ def f(x, y):
         return f(x+2, y) + f(x+5, y) + f(x**2, y)
 
 print(f(4, 36)) # См. условие задачи
+
+# @section С умножением
+# @note Если программа должна содержать число `n`, выведите `f(1, n) * f(n, 16)`.
+def f(x, y):
+    if x > y:
+        return 0
+    if x == y:
+        return 1
+    return f(x + 1, y) + f(x * 2, y)
+
+print(f(1, 10) * f(10, 16))
