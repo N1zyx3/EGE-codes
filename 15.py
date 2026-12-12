@@ -25,6 +25,6 @@ p=[i for i in range(25, 65)]
 q=[i for i in range(40, 116)]
 a=[]
 for x in range(150):
-    if (x not in p) or (x not in q) or (x in a)==0:
+    if (x not in p) or (x not in q) or (x in a)==0: # Инвертируем результат логического выражения из задачи
         a.append(x)
 print(a[-1] - a[0])
