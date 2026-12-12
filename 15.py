@@ -27,4 +27,4 @@ a=[]
 for x in range(150):
     if (x not in p) or (x not in q) or (x in a)==0:
         a.append(x)
-print(a)
+print(a[-1] - a[0])
